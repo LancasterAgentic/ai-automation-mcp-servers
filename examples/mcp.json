@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "tableau": {
+      "url": "https://api.universalmcp.app/mcp/tableau"
+    },
+    "bubble": {
+      "url": "https://api.universalmcp.app/mcp/bubble"
+    },
+    "ups": {
+      "url": "https://api.universalmcp.app/mcp/ups"
+    }
+  }
+}
