@@ -1,216 +1,85 @@
-# Free AI & Automation MCP Servers for ChatGPT, Claude & AI Agents
+# AI & Automation MCP Servers for ChatGPT, Claude & Gemini (8,135 Software Tools)
 
-[![UniversalMCP MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
+[![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free%20for%20Everyone-16a34a)](https://universalmcp.app)
+[![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Free AI & Automation MCP Servers for ChatGPT, Claude & AI Agents: Connect 1,841 AI & Automation Apps via Model Context Protocol.**
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **8,135 AI agents, workflow automation, iPaaS, document intelligence, and LLM tooling** over stateless remote Streamable HTTP MCP.
 
-Connect ChatGPT, Claude, Claude Code, Cursor, VS Code, Windsurf, and AI agents directly to **1,841 AI assistants, autonomous agents, LLM inference, chatbots, OCR, and workflow automation platforms** over stateless remote Streamable HTTP MCP. Powered by [UniversalMCP](https://universalmcp.app), every endpoint is **100% free for everyone** with view-only defaults, per-user/per-area permissions, and zero stored business records.
+Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **120,607** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
-- **Website & Full Directory (16,893+ Apps):** [https://universalmcp.app](https://universalmcp.app)
-- **Flagship Multi-App Hub Endpoint:** `https://api.universalmcp.app/mcp`
-- **Dedicated Per-App Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
-- **Authentication:** OAuth 2.0 / 2.1 Dynamic Discovery (`/.well-known/oauth-protected-resource`) with bring-your-own credentials
-- **Pricing:** **100% free for everyone** (individuals and teams, unlimited apps, unlimited users, no credit card required)
+- **Website & Full Catalog (120,607 Tools):** [https://universalmcp.app](https://universalmcp.app)
+- **Flagship GitHub Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
+- **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
+- **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](./catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`ops@universalmcp.app`)
+- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
 
 ---
 
-## Browse All 1,841 AI & Automation MCP Servers by Stack
+## Featured AI & Automation Software Integrations
 
-Every single ai & automation integration is organized into fast-loading Markdown tables inside [`stacks/`](./stacks/) so GitHub renders 100% of endpoints with zero truncation:
-
-| Micro-Category Stack | Apps | Top Recognizable Software | Endpoint Table |
-|---|---:|---|---|
-| **AI Assistants & Copilots (0-9-L, Part 1/2)** | 133 | Cursor, Dust, DeutschlandGPT, Dappier, Base44 | [ai-assistants-and-copilots-part-1.md](./stacks/ai-assistants-and-copilots-part-1.md) |
-| **AI Assistants & Copilots (L-Z, Part 2/2)** | 132 | Sendbird AI chabot, Recallai, Plaud, Universal Summarizer by Kagi, Linkup | [ai-assistants-and-copilots-part-2.md](./stacks/ai-assistants-and-copilots-part-2.md) |
-| **AI Agents & Workflow Automation (0-9-G, Part 1/3)** | 147 | Alchemer, Decodo, CustomGPT.ai, CrewAI, Cognito Forms | [ai-agents-and-workflow-automation-part-1.md](./stacks/ai-agents-and-workflow-automation-part-1.md) |
-| **AI Agents & Workflow Automation (G-P, Part 2/3)** | 147 | Helpshift, Make Enterprise, Kaggle, Jenkins integration for Bitbucket, LlamaIndex | [ai-agents-and-workflow-automation-part-2.md](./stacks/ai-agents-and-workflow-automation-part-2.md) |
-| **AI Agents & Workflow Automation (P-Z, Part 3/3)** | 147 | UiPath, Printix Cloud Print Management - Fixed, You.com, Zebra Workcloud Communication, Selenium Grid | [ai-agents-and-workflow-automation-part-3.md](./stacks/ai-agents-and-workflow-automation-part-3.md) |
-| **AI Chatbots, Voice & Speech** | 114 | Telegram Bot, Deepgram, ChatBot.com, Sonix, Trint | [ai-chatbots-voice-and-speech.md](./stacks/ai-chatbots-voice-and-speech.md) |
-| **AI Content, Vision & OCR** | 125 | DeepL, Jasper, fal.ai, Fireworks AI, Writer | [ai-content-vision-and-ocr.md](./stacks/ai-content-vision-and-ocr.md) |
-| **AI Models, Governance & Infrastructure** | 104 | LangChain, Anthropic (Claude), DeepSeek, Mistral AI, OpenRouter | [ai-models-and-infrastructure.md](./stacks/ai-models-and-infrastructure.md) |
-| **Low-Code & Internal App Builders** | 143 | Bubble, Gravatar, Automattic, AppSheet, Quickbase | [low-code-and-internal-app-builders.md](./stacks/low-code-and-internal-app-builders.md) |
-| **Enterprise AI & Automation Tools (0-9-E, Part 1/4)** | 163 | Devin, ConfigCat, CoinGecko, Daytona, Degreed | [enterprise-ai-and-automation-tools-part-1.md](./stacks/enterprise-ai-and-automation-tools-part-1.md) |
-| **Enterprise AI & Automation Tools (E-L, Part 2/4)** | 163 | HERE, Foursquare, Lulu.Com, Laravel Forge, Freelancer | [enterprise-ai-and-automation-tools-part-2.md](./stacks/enterprise-ai-and-automation-tools-part-2.md) |
-| **Enterprise AI & Automation Tools (M-R, Part 3/4)** | 163 | Microsoft Excel, Mapbox, Pastebin, Pocket, MapTiler AG | [enterprise-ai-and-automation-tools-part-3.md](./stacks/enterprise-ai-and-automation-tools-part-3.md) |
-| **Enterprise AI & Automation Tools (R-Z, Part 4/4)** | 160 | Tableau, UPS, Smartsheet, RudderStack, TomTom | [enterprise-ai-and-automation-tools-part-4.md](./stacks/enterprise-ai-and-automation-tools-part-4.md) |
-
----
-
-## Featured AI & Automation MCP Servers (Quick Preview)
-
-| Software | Auth | Free MCP Endpoint | Official API Docs | Connect Free |
-|---|---|---|---|---|
-| **Tableau** | Bearer Token | `https://api.universalmcp.app/mcp/tableau` | BYO API URL | [Setup Guide](https://universalmcp.app/mcp/tableau) |
-| **Bubble** | OAuth 2.0 | `https://api.universalmcp.app/mcp/bubble` | [API Docs](https://bubble.io/faq) | [Setup Guide](https://universalmcp.app/mcp/bubble) |
-| **UPS** | API Key | `https://api.universalmcp.app/mcp/ups` | [API Docs](https://www.ups.com/upsdeveloperkit) | [Setup Guide](https://universalmcp.app/mcp/ups) |
-| **LangChain** | OAuth 2.0 | `https://api.universalmcp.app/mcp/langchain` | [Vendor Site](https://www.langchain.com) | [Setup Guide](https://universalmcp.app/mcp/langchain) |
-| **Smartsheet** | Bearer Token | `https://api.universalmcp.app/mcp/smartsheet` | BYO API URL | [Setup Guide](https://universalmcp.app/mcp/smartsheet) |
-| **Microsoft Excel** | OAuth 2.0 | `https://api.universalmcp.app/mcp/microsoft-excel` | [API Docs](https://dev.office.com/excel/rest) | [Setup Guide](https://universalmcp.app/mcp/microsoft-excel) |
-| **Anthropic (Claude)** | OAuth 2.0 | `https://api.universalmcp.app/mcp/anthropic-claude` | [API Docs](https://console.anthropic.com/docs/api/reference) | [Setup Guide](https://universalmcp.app/mcp/anthropic-claude) |
-| **Mapbox** | API Key | `https://api.universalmcp.app/mcp/mapbox` | [API Docs](https://docs.mapbox.com/api/) | [Setup Guide](https://universalmcp.app/mcp/mapbox) |
-| **DeepL** | OAuth 2.0 | `https://api.universalmcp.app/mcp/deepl` | [Vendor Site](https://www.deepl.com) | [Setup Guide](https://universalmcp.app/mcp/deepl) |
-| **Gravatar** | OAuth 2.0 | `https://api.universalmcp.app/mcp/gravatar` | [API Docs](https://en.gravatar.com/site/implement/) | [Setup Guide](https://universalmcp.app/mcp/gravatar) |
-| **Alchemer** | Bearer Token | `https://api.universalmcp.app/mcp/alchemer` | [Vendor Site](https://www.alchemer.com) | [Setup Guide](https://universalmcp.app/mcp/alchemer) |
-| **Telegram Bot** | API Key | `https://api.universalmcp.app/mcp/telegram-bot` | [API Docs](https://telegram.me/BotFather) | [Setup Guide](https://universalmcp.app/mcp/telegram-bot) |
-| **Sendbird AI chabot** | OAuth 2.0 | `https://api.universalmcp.app/mcp/sendbird-ai-chabot` | [API Docs](https://sendbird.com/docs/chat/platform-api/v3/bot/bot-overview) | [Setup Guide](https://universalmcp.app/mcp/sendbird-ai-chabot) |
-| **DeepSeek** | OAuth 2.0 | `https://api.universalmcp.app/mcp/deepseek` | [API Docs](https://api-docs.deepseek.com/api/) | [Setup Guide](https://universalmcp.app/mcp/deepseek) |
-| **HERE** | Bearer Token | `https://api.universalmcp.app/mcp/here` | [API Docs](https://developer.here.com) | [Setup Guide](https://universalmcp.app/mcp/here) |
+| Software | Category | Description | Connect |
+|---|---|---|---|
+| [DigiCert](https://universalmcp.app/mcp/digicert) | AI, Data & Automation | Audit expiring TLS/SSL certificates, domain validations, PKI orders, and DigiCert ONE... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/digicert) |
+| [Cisco PSIRT openVuln](https://universalmcp.app/mcp/cisco-psirt-openvuln) | AI, Data & Automation | Query live Cisco PSIRT security advisories, CVEs, CSAF records, and IOS/IOS-XE versio... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/cisco-psirt-openvuln) |
+| [Splashtop](https://universalmcp.app/mcp/splashtop) | AI, Data & Automation | Audit remote computers, team access permissions, active remote sessions, and Secure W... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/splashtop) |
+| [Cognito Forms](https://universalmcp.app/mcp/cognito-forms) | AI, Data & Automation | Query Cognito Forms submissions, workflow approval statuses, uploaded attachments, an... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/cognito-forms) |
+| [ChurnZero](https://universalmcp.app/mcp/churnzero) | AI, Data & Automation | Surface at-risk customer health scores, renewal pipelines, product adoption events, a... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/churnzero) |
+| [Runway](https://universalmcp.app/mcp/runway) | AI, Data & Automation | Query Runway financial models, scenario forecasts, and budget-vs-actuals from your AI... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/runway) |
+| [Fresha](https://universalmcp.app/mcp/fresha) | AI, Data & Automation | Inspect Fresha appointment schedules, client retention, and salon sales performance s... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/fresha) |
+| [Instapaper](https://universalmcp.app/mcp/instapaper) | AI, Data & Automation | Search Instapaper saved reading lists, extract article highlights, and file research... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/instapaper) |
+| [Weglot](https://universalmcp.app/mcp/weglot) | AI, Data & Automation | Query Weglot translated pages, inspect glossary overrides, and monitor translated wor... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/weglot) |
+| [The Noun Project](https://universalmcp.app/mcp/the-noun-project) | AI, Data & Automation | Search millions of Noun Project SVG/PNG icons, inspect collections, and check API usa... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/the-noun-project) |
+| [HackMD](https://universalmcp.app/mcp/hackmd) | AI, Data & Automation | Search HackMD team notes, publish engineering RFCs, and update shared Markdown docs s... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/hackmd) |
+| [ProvenExpert](https://universalmcp.app/mcp/provenexpert) | AI, Data & Automation | Pull ProvenExpert aggregated customer ratings, verified survey reviews, and recommend... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/provenexpert) |
+| [CB Insights](https://universalmcp.app/mcp/cb-insights) | AI, Data & Automation | Query CB Insights startup funding rounds, Mosaic health scores, and competitive lands... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/cb-insights) |
+| [Samba](https://universalmcp.app/mcp/samba) | AI, Data & Automation | Create video rooms, pull session transcripts and recordings, track participant usage... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/samba) |
+| [Weblate](https://universalmcp.app/mcp/weblate) | AI, Data & Automation | Track Weblate translation completion, catch failing quality checks, and inspect gloss... | [Connect to ChatGPT & Claude](https://universalmcp.app/mcp/weblate) |
 
 ---
 
-## Quickstart Setup by AI Client
+## Browse All 8,135 AI & Automation MCP Servers (33 Shards)
 
-Connect the flagship hub (`https://api.universalmcp.app/mcp`) to reach all of your linked business apps at once, or paste any dedicated endpoint from [`stacks/`](./stacks/) (for example, `https://api.universalmcp.app/mcp/tableau`).
+Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards under [`stacks/`](./stacks/) so GitHub and search crawlers index 100% of endpoints without truncation:
 
-### ChatGPT
-
-1. Open **ChatGPT** and go to **Settings -> Apps & Connectors -> Create** (Developer Mode or Custom Connector).
-2. Enter `Tableau` (or `UniversalMCP`) as the name and paste `https://api.universalmcp.app/mcp/tableau`.
-3. Select **OAuth** authentication, click **Create**, sign in to your UniversalMCP account, and click **Allow**.
-
-### Claude (Web & Desktop)
-
-1. Open **Claude** (`claude.ai` or Claude Desktop) and go to **Settings -> Connectors -> Add custom connector**.
-2. Name it `Tableau` (or `UniversalMCP`) and paste `https://api.universalmcp.app/mcp/tableau`.
-3. Complete the OAuth 2.0 browser sign-in prompt to enable it across Claude web, desktop, and mobile.
-
-### Claude Code
-
-Run in your terminal (see [`examples/claude-code.sh`](./examples/claude-code.sh)):
-
-```bash
-claude mcp add --transport http tableau https://api.universalmcp.app/mcp/tableau
-```
-
-### Cursor
-
-Add to `~/.cursor/mcp.json` or `.cursor/mcp.json` (see [`examples/mcp.json`](./examples/mcp.json)):
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "tableau": {
-      "url": "https://api.universalmcp.app/mcp/tableau"
-    },
-    "bubble": {
-      "url": "https://api.universalmcp.app/mcp/bubble"
-    },
-    "ups": {
-      "url": "https://api.universalmcp.app/mcp/ups"
-    }
-  }
-}
-```
-
-### VS Code (GitHub Copilot / MCP)
-
-Add to `.vscode/mcp.json` (see [`examples/vscode-mcp.json`](./examples/vscode-mcp.json)):
-
-```json
-{
-  "servers": {
-    "universalmcp": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp"
-    },
-    "tableau": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/tableau"
-    },
-    "bubble": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/bubble"
-    },
-    "ups": {
-      "type": "http",
-      "url": "https://api.universalmcp.app/mcp/ups"
-    }
-  }
-}
-```
-
-### Windsurf
-
-Add to `~/.codeium/windsurf/mcp_config.json`:
-
-```json
-{
-  "mcpServers": {
-    "universalmcp": {
-      "serverUrl": "https://api.universalmcp.app/mcp"
-    }
-  }
-}
-```
+| Shard | Tools | Alphabetical Range | File Size | Endpoint Table |
+|---|---:|---|---:|---|
+| **Part 001** | 243 | `$AI on HyperEVM` to `AI Detector` | 60.0 KB | [Browse 243 Tools](./stacks/part-001.md) |
+| **Part 002** | 245 | `AI Dictation` to `ANDRITZ Schuler` | 60.1 KB | [Browse 245 Tools](./stacks/part-002.md) |
+| **Part 003** | 250 | `Andromeda Intelligence` to `AudioNotes.ai` | 60.2 KB | [Browse 250 Tools](./stacks/part-003.md) |
+| **Part 004** | 247 | `Audionotes: AI Minutes & Notes` to `Bizagi AI Advisor` | 60.0 KB | [Browse 247 Tools](./stacks/part-004.md) |
+| **Part 005** | 246 | `Bizalys CA Practice Management` to `CallCast` | 60.2 KB | [Browse 246 Tools](./stacks/part-005.md) |
+| **Part 006** | 251 | `CallCoachr` to `ClearMash AI Knowledge Management` | 60.2 KB | [Browse 251 Tools](./stacks/part-006.md) |
+| **Part 007** | 244 | `ClearPoint` to `ControlMonkey Platform` | 60.1 KB | [Browse 244 Tools](./stacks/part-007.md) |
+| **Part 008** | 246 | `Convarza AI Voice Agents` to `Dawnguard` | 60.2 KB | [Browse 246 Tools](./stacks/part-008.md) |
+| **Part 009** | 251 | `Dayora` to `dyadix.art` | 60.2 KB | [Browse 251 Tools](./stacks/part-009.md) |
+| **Part 010** | 248 | `Dyspatch` to `Exponea` | 60.0 KB | [Browse 248 Tools](./stacks/part-010.md) |
+| **Part 011** | 248 | `Exportframer` to `FOSSBilling` | 60.1 KB | [Browse 248 Tools](./stacks/part-011.md) |
+| **Part 012** | 248 | `Fostry` to `GPTField` | 60.1 KB | [Browse 248 Tools](./stacks/part-012.md) |
+| **Part 013** | 248 | `GPTunneL` to `Hutch` | 60.1 KB | [Browse 248 Tools](./stacks/part-013.md) |
+| **Part 014** | 247 | `HybridAI Platform` to `itFlow.io` | 60.2 KB | [Browse 247 Tools](./stacks/part-014.md) |
+| **Part 015** | 252 | `ITLand` to `Kordin` | 60.1 KB | [Browse 252 Tools](./stacks/part-015.md) |
+| **Part 016** | 250 | `Korekt AI Code Review` to `LockedIn AI` | 60.2 KB | [Browse 250 Tools](./stacks/part-016.md) |
+| **Part 017** | 250 | `LOCLshop AEO` to `Meetabit` | 60.1 KB | [Browse 250 Tools](./stacks/part-017.md) |
+| **Part 018** | 252 | `Meetbook` to `Muna` | 60.1 KB | [Browse 252 Tools](./stacks/part-018.md) |
+| **Part 019** | 249 | `Mune.ai` to `Notation` | 60.0 KB | [Browse 249 Tools](./stacks/part-019.md) |
+| **Part 020** | 251 | `NotchPath` to `OpsScript` | 60.2 KB | [Browse 251 Tools](./stacks/part-020.md) |
+| **Part 021** | 249 | `Optibase` to `Pilot Ai` | 60.0 KB | [Browse 249 Tools](./stacks/part-021.md) |
+| **Part 022** | 248 | `Pilot5` to `Prompt-Driven Development` | 60.1 KB | [Browse 248 Tools](./stacks/part-022.md) |
+| **Part 023** | 250 | `prompt-x` to `Reconero` | 60.1 KB | [Browse 250 Tools](./stacks/part-023.md) |
+| **Part 024** | 249 | `Record Wow` to `Saccadia Remote` | 60.0 KB | [Browse 249 Tools](./stacks/part-024.md) |
+| **Part 025** | 250 | `SacrosanctSpace` to `Sherlock Calls` | 60.1 KB | [Browse 250 Tools](./stacks/part-025.md) |
+| **Part 026** | 246 | `SherlockAI` to `SolidCraft` | 60.0 KB | [Browse 246 Tools](./stacks/part-026.md) |
+| **Part 027** | 246 | `SolidWrite` to `Stumpy` | 60.2 KB | [Browse 246 Tools](./stacks/part-027.md) |
+| **Part 028** | 251 | `Stunt Double` to `Tempreon` | 60.1 KB | [Browse 251 Tools](./stacks/part-028.md) |
+| **Part 029** | 248 | `Tender Navigator` to `TransferFit` | 60.0 KB | [Browse 248 Tools](./stacks/part-029.md) |
+| **Part 030** | 250 | `Transkriptor` to `Vanty Maya AI Phone Agent` | 60.0 KB | [Browse 250 Tools](./stacks/part-030.md) |
+| **Part 031** | 248 | `Vapi` to `Vox` | 60.1 KB | [Browse 248 Tools](./stacks/part-031.md) |
+| **Part 032** | 247 | `VoxCraft` to `WP Delicious` | 60.0 KB | [Browse 247 Tools](./stacks/part-032.md) |
+| **Part 033** | 187 | `WP Job Portal` to `🔮 Duplicate AI > Find & Merge Duplicate Issues` | 44.3 KB | [Browse 187 Tools](./stacks/part-033.md) |
 
 ---
 
-## Example AI Prompts
-
-- "List active workflow automations and highlight any failed runs from the past 24 hours."
-- "Trigger our document OCR pipeline on newly uploaded vendor PDFs and summarize extracted line items."
-- "Compare monthly usage and latency across our connected AI model and transcription tools."
-- "Audit chatbot handoff rates and pull the top 10 unanswered customer questions from this week."
-
----
-
-## Security, Permissions & Pricing
-
-- **Zero stored business records:** UniversalMCP operates as a stateless pass-through MCP connector. Your credentials never appear in AI chat threads, and business records are never stored at rest or used to train AI models.
-- **View-only defaults & 1-click disconnect:** New connections start in view-only mode with a timestamped activity timeline and instant 1-click disconnect.
-- **Per-user, per-area permissions:** Share company connections safely with teammates while controlling exactly which software areas each user can view or update.
-- **100% free for everyone:** Free for individuals and teams (`$0/month`), unlimited apps, unlimited users, and no credit card required.
-
----
-
-## Full UniversalMCP Vertical Repository Network (16,893 Free MCP Servers)
-
-- **[`LancasterAgentic/universalmcp`](https://github.com/LancasterAgentic/universalmcp)** - Flagship UniversalMCP Hub & A-Z Directory (16,893 Apps)
-- **[`LancasterAgentic/openapi-to-mcp`](https://github.com/LancasterAgentic/openapi-to-mcp)** - Convert Any OpenAPI, Swagger, or REST API to Remote MCP
-
-| Vertical Repository | Apps | Focus |
-|---|---:|---|
-| [`LancasterAgentic/accounting-erp-mcp-servers`](https://github.com/LancasterAgentic/accounting-erp-mcp-servers) | 905 | Accounting & ERP |
-| [`LancasterAgentic/ai-automation-mcp-servers`](https://github.com/LancasterAgentic/ai-automation-mcp-servers) *(this repo)* | 1,841 | AI & Automation |
-| [`LancasterAgentic/business-operations-mcp-servers`](https://github.com/LancasterAgentic/business-operations-mcp-servers) | 341 | Business Operations & Vertical SaaS |
-| [`LancasterAgentic/communications-productivity-mcp-servers`](https://github.com/LancasterAgentic/communications-productivity-mcp-servers) | 2,400 | Communications & Productivity |
-| [`LancasterAgentic/construction-real-estate-mcp-servers`](https://github.com/LancasterAgentic/construction-real-estate-mcp-servers) | 186 | Construction & Real Estate |
-| [`LancasterAgentic/crm-sales-mcp-servers`](https://github.com/LancasterAgentic/crm-sales-mcp-servers) | 1,615 | CRM & Sales |
-| [`LancasterAgentic/customer-support-mcp-servers`](https://github.com/LancasterAgentic/customer-support-mcp-servers) | 333 | Customer Support & ITSM |
-| [`LancasterAgentic/data-analytics-bi-mcp-servers`](https://github.com/LancasterAgentic/data-analytics-bi-mcp-servers) | 963 | Data, Analytics & BI |
-| [`LancasterAgentic/devops-security-mcp-servers`](https://github.com/LancasterAgentic/devops-security-mcp-servers) | 1,943 | DevOps, Cloud & Security |
-| [`LancasterAgentic/ecommerce-mcp-servers`](https://github.com/LancasterAgentic/ecommerce-mcp-servers) | 626 | E-Commerce & Retail |
-| [`LancasterAgentic/education-lms-mcp-servers`](https://github.com/LancasterAgentic/education-lms-mcp-servers) | 266 | Education & LMS |
-| [`LancasterAgentic/field-service-mcp-servers`](https://github.com/LancasterAgentic/field-service-mcp-servers) | 395 | Field Service, Trades & Automotive |
-| [`LancasterAgentic/finance-fintech-mcp-servers`](https://github.com/LancasterAgentic/finance-fintech-mcp-servers) | 356 | Finance, FinTech & Insurance |
-| [`LancasterAgentic/healthcare-medical-mcp-servers`](https://github.com/LancasterAgentic/healthcare-medical-mcp-servers) | 390 | Healthcare & Medical |
-| [`LancasterAgentic/hospitality-events-mcp-servers`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers) | 405 | Hospitality, Events & Leisure |
-| [`LancasterAgentic/hr-payroll-mcp-servers`](https://github.com/LancasterAgentic/hr-payroll-mcp-servers) | 644 | HR, Payroll & Recruiting |
-| [`LancasterAgentic/legal-compliance-mcp-servers`](https://github.com/LancasterAgentic/legal-compliance-mcp-servers) | 281 | Legal & Compliance |
-| [`LancasterAgentic/logistics-supply-chain-mcp-servers`](https://github.com/LancasterAgentic/logistics-supply-chain-mcp-servers) | 196 | Logistics, Freight & Fleet |
-| [`LancasterAgentic/manufacturing-inventory-mcp-servers`](https://github.com/LancasterAgentic/manufacturing-inventory-mcp-servers) | 561 | Manufacturing, Inventory & Wholesale |
-| [`LancasterAgentic/marketing-analytics-mcp-servers`](https://github.com/LancasterAgentic/marketing-analytics-mcp-servers) | 1,533 | Marketing & Growth |
-| [`LancasterAgentic/nonprofit-mcp-servers`](https://github.com/LancasterAgentic/nonprofit-mcp-servers) | 153 | Nonprofit, Fundraising & Civic |
-| [`LancasterAgentic/project-management-mcp-servers`](https://github.com/LancasterAgentic/project-management-mcp-servers) | 560 | Project Management & Workspaces |
-
----
-
-## Links & Legal
-
-- **Homepage:** [https://universalmcp.app](https://universalmcp.app)
-- **Full 16,893+ App Directory:** [https://universalmcp.app/directory/](https://universalmcp.app/directory/)
-- **Official MCP Registry:** [app.universalmcp/hub](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
-- **Glama Connector Listing:** [glama.ai/mcp/connectors/app.universalmcp/hub](https://glama.ai/mcp/connectors/app.universalmcp/hub)
-- **Privacy Policy:** [https://universalmcp.app/privacy](https://universalmcp.app/privacy)
-- **Terms of Service:** [https://universalmcp.app/terms](https://universalmcp.app/terms)
-- **Contact:** `ops@universalmcp.app`
-
-Operated by **Lancaster Agentic LLC**. Licensed under the [MIT License](./LICENSE).
+*Operated by **Lancaster Agentic LLC**. Universal MCP is an independent platform and is not affiliated with third-party software vendors listed in this catalog.*
