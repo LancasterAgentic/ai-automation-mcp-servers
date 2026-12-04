@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse AI & Automation by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/ai-automation/](https://lancasteragentic.github.io/ai-automation/) and live at [https://universalmcp.app/category/ai-data-and-automation](https://universalmcp.app/category/ai-data-and-automation):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Workflow Automation & iPaaS Connectors](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/workflow-ipaas-automation-mcp-servers.md)** | 2,198 | [Docs Page](https://lancasteragentic.github.io/ai-automation/workflow-ipaas-automation/) |
+| **[AI Agents, LLM Routers & Model Platforms](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/ai-agent-orchestration-mcp-servers.md)** | 2,573 | [Docs Page](https://lancasteragentic.github.io/ai-automation/ai-agent-orchestration/) |
+| **[Intelligent Document Processing (IDP) & OCR](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/document-ocr-idp-mcp-servers.md)** | 258 | [Docs Page](https://lancasteragentic.github.io/ai-automation/document-ocr-idp/) |
+| **[RPA, Headless Browsers & Web Scraping](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/rpa-browser-automation-mcp-servers.md)** | 515 | [Docs Page](https://lancasteragentic.github.io/ai-automation/rpa-browser-automation/) |
+| **[Voice AI, Speech-to-Text & Meeting Assistants](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/voice-ai-transcription-mcp-servers.md)** | 630 | [Docs Page](https://lancasteragentic.github.io/ai-automation/voice-ai-transcription/) |
+| **[Smart Forms, Intake Portals & Data Capture](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/form-builders-data-capture-mcp-servers.md)** | 274 | [Docs Page](https://lancasteragentic.github.io/ai-automation/form-builders-data-capture/) |
+| **[LLM Observability, Evals & AI Guardrails](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/llm-observability-evals-mcp-servers.md)** | 361 | [Docs Page](https://lancasteragentic.github.io/ai-automation/llm-observability-evals/) |
+| **[Vector Databases, Search & RAG Infrastructure](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/search-rag-vector-dbs-mcp-servers.md)** | 696 | [Docs Page](https://lancasteragentic.github.io/ai-automation/search-rag-vector-dbs/) |
+| **[Low-Code Apps & Internal Ops Tool Builders](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/low-code-internal-tools-mcp-servers.md)** | 259 | [Docs Page](https://lancasteragentic.github.io/ai-automation/low-code-internal-tools/) |
+| **[API Gateways, Webhooks & Developer Portals](https://github.com/LancasterAgentic/ai-automation-mcp-servers/blob/main/industries/api-management-gateways-mcp-servers.md)** | 140 | [Docs Page](https://lancasteragentic.github.io/ai-automation/api-management-gateways/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured AI & Automation Software Integrations
 
 | Software | Category | Description | Connect |
