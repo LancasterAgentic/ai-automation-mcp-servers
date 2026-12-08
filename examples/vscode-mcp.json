@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "tableau": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/tableau"
+    },
+    "bubble": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/bubble"
+    },
+    "ups": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/ups"
+    }
+  }
+}
